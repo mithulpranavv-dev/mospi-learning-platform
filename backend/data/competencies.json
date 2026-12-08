@@ -1,0 +1,112 @@
+{
+  "competencies": [
+    {
+      "id": "sampling",
+      "name": "Sampling Theory",
+      "description": "Probability and stratified sampling, sample size estimation and estimators for national surveys"
+    },
+    {
+      "id": "survey",
+      "name": "Survey Design",
+      "description": "Questionnaire design, field operations, non-response handling and survey quality control"
+    },
+    {
+      "id": "national_accounts",
+      "name": "National Accounts",
+      "description": "GDP estimation, production, income and expenditure approaches, base year revision"
+    },
+    {
+      "id": "index_numbers",
+      "name": "Index Numbers",
+      "description": "Consumer price index, wholesale price index, index of industrial production and weighting schemes"
+    },
+    {
+      "id": "inference",
+      "name": "Statistical Inference",
+      "description": "Hypothesis testing, confidence intervals, regression and time series analysis"
+    },
+    {
+      "id": "python",
+      "name": "Python for Data Analysis",
+      "description": "Python, pandas, numpy and reproducible data analysis workflows"
+    },
+    {
+      "id": "cleaning",
+      "name": "Data Cleaning",
+      "description": "Missing values, outlier detection, validation rules and imputation for administrative data"
+    },
+    {
+      "id": "visualization",
+      "name": "Data Visualization",
+      "description": "Charts, dashboards and communicating statistics to non-technical audiences"
+    },
+    {
+      "id": "standards",
+      "name": "Official Statistics Standards",
+      "description": "Fundamental principles of official statistics, metadata standards, SDG indicators and national indicator framework"
+    },
+    {
+      "id": "writing",
+      "name": "Report Writing",
+      "description": "Statistical press releases, technical reports and policy briefs"
+    },
+    {
+      "id": "ml",
+      "name": "Machine Learning Basics",
+      "description": "Supervised learning, clustering and model evaluation applied to official data"
+    }
+  ],
+  "roles": [
+    {
+      "id": "stat_officer",
+      "name": "Statistical Officer",
+      "targets": {
+        "sampling": 4,
+        "survey": 4,
+        "national_accounts": 3,
+        "index_numbers": 4,
+        "inference": 4,
+        "python": 3,
+        "cleaning": 4,
+        "visualization": 3,
+        "standards": 4,
+        "writing": 4,
+        "ml": 2
+      }
+    },
+    {
+      "id": "data_analyst",
+      "name": "Data Analyst",
+      "targets": {
+        "sampling": 3,
+        "survey": 3,
+        "national_accounts": 2,
+        "index_numbers": 3,
+        "inference": 4,
+        "python": 5,
+        "cleaning": 5,
+        "visualization": 5,
+        "standards": 3,
+        "writing": 3,
+        "ml": 4
+      }
+    },
+    {
+      "id": "survey_supervisor",
+      "name": "Survey Supervisor",
+      "targets": {
+        "sampling": 4,
+        "survey": 5,
+        "national_accounts": 2,
+        "index_numbers": 3,
+        "inference": 3,
+        "python": 2,
+        "cleaning": 4,
+        "visualization": 3,
+        "standards": 4,
+        "writing": 3,
+        "ml": 1
+      }
+    }
+  ]
+}

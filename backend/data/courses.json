@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Sampling Methods for Official Surveys",
+    "description": "Stratified, cluster and multistage sampling design with sample size calculation for household surveys",
+    "hours": 10
+  },
+  {
+    "id": 2,
+    "title": "Estimation and Variance in Complex Surveys",
+    "description": "Design weights, post stratification, ratio and regression estimators and variance estimation",
+    "hours": 12
+  },
+  {
+    "id": 3,
+    "title": "Questionnaire Design Workshop",
+    "description": "Writing clear survey questions, pilot testing, translation and reducing response bias",
+    "hours": 6
+  },
+  {
+    "id": 4,
+    "title": "Field Operations and Quality Control",
+    "description": "Managing enumerators, supervision checks, re-interviews and non-response follow up",
+    "hours": 8
+  },
+  {
+    "id": 5,
+    "title": "Introduction to National Accounts",
+    "description": "Production, income and expenditure approaches to GDP, supply and use tables and base year revision",
+    "hours": 14
+  },
+  {
+    "id": 6,
+    "title": "Price Statistics and Index Numbers",
+    "description": "Construction of consumer price index and wholesale price index, weights, base period and chain linking",
+    "hours": 10
+  },
+  {
+    "id": 7,
+    "title": "Statistical Inference with Python",
+    "description": "Hypothesis testing, confidence intervals, regression and time series using statsmodels and scipy",
+    "hours": 12
+  },
+  {
+    "id": 8,
+    "title": "Applied Time Series for Economic Data",
+    "description": "Seasonal adjustment, trend extraction, forecasting and revision analysis for official indicators",
+    "hours": 12
+  },
+  {
+    "id": 9,
+    "title": "Python and Pandas for Data Analysis",
+    "description": "Data frames, grouping, merging, vectorised numpy operations and reproducible notebooks",
+    "hours": 16
+  },
+  {
+    "id": 10,
+    "title": "Data Cleaning and Validation",
+    "description": "Handling missing values, detecting outliers, rule based validation and imputation of administrative data",
+    "hours": 8
+  },
+  {
+    "id": 11,
+    "title": "Data Visualization and Dashboards",
+    "description": "Building clear charts and interactive dashboards to communicate statistics to the public",
+    "hours": 8
+  },
+  {
+    "id": 12,
+    "title": "Principles of Official Statistics",
+    "description": "Fundamental principles, confidentiality, metadata standards, SDG indicators and the national indicator framework",
+    "hours": 6
+  },
+  {
+    "id": 13,
+    "title": "Writing Statistical Reports and Press Releases",
+    "description": "Plain language reporting, technical notes, policy briefs and release calendars",
+    "hours": 6
+  },
+  {
+    "id": 14,
+    "title": "Machine Learning for Official Statistics",
+    "description": "Supervised learning, clustering, model evaluation and responsible use of machine learning on survey and administrative data",
+    "hours": 16
+  },
+  {
+    "id": 15,
+    "title": "Introduction to SQL for Statisticians",
+    "description": "Querying relational databases, joins, aggregation and building data marts for statistical production",
+    "hours": 10
+  },
+  {
+    "id": 16,
+    "title": "Big Data and Alternative Data Sources",
+    "description": "Using satellite, mobile and web data to complement traditional surveys",
+    "hours": 8
+  }
+]
